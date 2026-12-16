@@ -1,6 +1,13 @@
 # Hi, I'm Touseef
 
-I'm a .NET developer. I build desktop apps and libraries in C#, mostly for cameras, imaging and thermal vision. These days I use Avalonia with MVVM (CommunityToolkit.Mvvm) for most new UI work, and I still maintain a lot of WPF.
+I'm a software developer working in C# and C++. Most of my work is around cameras, image processing, computer vision and control systems. These days I use Avalonia with MVVM (CommunityToolkit.Mvvm) for most new UI work, and I still maintain a lot of WPF.
+
+## What I do
+
+- **Control systems** in .NET and C++, from device protocols up to the desktop app that runs them
+- **Image processing and computer vision**, including thermal imaging and OpenCV
+- **AI** for vision tasks
+- **Desktop apps and libraries** in C# with Avalonia and WPF
 
 ## What I'm working on
 
@@ -19,7 +26,7 @@ I'm a .NET developer. I build desktop apps and libraries in C#, mostly for camer
 
 ## Tools I use most
 
-C#, .NET, Avalonia, WPF, CommunityToolkit.Mvvm, Actipro, OpenCV, GigE Vision / GenICam
+C#, .NET, C++, Avalonia, WPF, CommunityToolkit.Mvvm, Actipro, OpenCV, GigE Vision / GenICam
 
 ## Get in touch
 
